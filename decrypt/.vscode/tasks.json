@@ -1,0 +1,16 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build decrypt",
+      "type": "shell",
+      "command": "gcc",
+      "args": ["main_decrypt.c", "rc4.c", "-o", "decrypt"],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": ["$gcc"]
+    }
+  ]
+}
